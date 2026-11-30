@@ -1,0 +1,19 @@
+name: Runner info
+
+on: push
+
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hostname
+        run: hostname
+
+      - name: Gebruiker
+        run: whoami
+
+      - name: Besturingssysteem
+        run: uname -a
+
+      - name: Inhoud werkmap
+        run: ls -la
